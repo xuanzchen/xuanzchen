@@ -31,13 +31,6 @@ Email: xuanzhichen (at) stu.pku.edu.cn |
 | iST End-to-End Model *(Stanford summer research)* | We are mapping raw fluorescence images directly to a gene-by-cell matrix through a shared latent space, aiming to reduce error propagation and generalize across batches, microscope platforms, and iST technologies | Deep learning, iST, Vision Transformers, foundation models |
 | iST Upstream Processing Agent *(in development)* | We are automating data organization, QC, parameter tuning, algorithm selection, and workflow orchestration for registration, data augmentation, spot detection, decoding, and cell segmentation across platforms | Scientific agents, iST, autonomous image processing, workflow orchestration |
 
-## Working principles
-
-I care about systems that are biologically grounded, computationally
-reproducible, and honest about uncertainty. I am especially interested in work
-that connects reliable scientific software, careful data processing, and models
-that remain interpretable to domain researchers.
-
 Outside research, I enjoy playing volleyball.
 
 ---

@@ -30,7 +30,7 @@ it reproducibly.
 
 ## Preprint
 
-- Nianping Liu, **Xuanzhi Chen**, Miao Cui, Xiaoying Liao, Xiaoke Song, Sairam Pantham, Weize Xu, and Xiaojie Qiu. **Bio-Babel: autonomous cross-language reconstruction of agent-ready computational biology ecosystems.** *bioRxiv*, 2026. [doi:10.64898/2026.08.30.743167](https://doi.org/10.64898/2026.08.30.743167). Submitted to *Nature Computational Science*.
+- Nianping Liu, **Xuanzhi Chen**, Miao Cui, Xiaoying Liao, Xiaoke Song, Sairam Pantham, Weize Xu, and Xiaojie Qiu. **Bio-Babel: autonomous cross-language reconstruction of agent-ready computational biology ecosystems.** *bioRxiv*, 2026. [doi:10.64898/2026.08.30.743167](https://doi.org/10.64898/2026.08.30.743167)
 
 ## Selected work
 
